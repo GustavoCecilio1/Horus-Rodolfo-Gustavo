@@ -1,0 +1,144 @@
+RELATÓRIO DE EXTRAÇÃO OCR
+======================================================================
+Arquivo de origem: Carlinete da Silva Oliveira.pdf
+
+[DETALHES DO OCR]
+- Provedor: google_vision
+- Páginas OCR: 15
+- Confiança média informada: 0.912
+- Custo estimado: $0.0225
+- Idiomas detectados: pt
+- Tokens Claude (total): 18,419
+
+[DADOS DE IDENTIFICAÇÃO]
+- Nome: CARLINETE DA SILVA OLIVEIRA
+- CPF: 010.484.485-09
+- Sexo: F
+- Idade atual: 39 (à época do acidente: 39 anos)
+- Profissão: MULTIOPERADOR
+- Data de nascimento: 01/05/1984
+
+[DADOS DO EVENTO]
+- Data do evento: 07/04/2024
+- Tipo do evento: Acidente de moto
+- Local: ⚠️ não identificado (verificar no documento original)
+- Circunstâncias: Sofreu acidente de moto no momento em que estava como passageira na moto conduzida por seu companheiro, quando este veio a perder o controle do veículo na tentativa de desviar de obstáculos que haviam na pista. Acabou por colidir diretamente contra um cavalete ocasionando em queda. Devido ao impacto, obteve fratura-luxação no úmero e fraturas na clavícula
+
+[DIAGNÓSTICO]
+- CID principal: S43.0
+- CIDs secundários: S42.2, S43.0, S42.7
+- Descrição diagnóstica: Fratura/luxação anterior do ombro esquerdo, fratura do úmero proximal e fraturas na clavícula
+
+[CRONOLOGIA (trechos principais)]
+- 07/04/2024: Acidente de moto com fratura-luxação no úmero e fraturas na clavícula
+- 07/04/2024: Atestado médico prescrevendo afastamento de 03 (três) dias por motivos de saúde
+- 10/04/2024: Último dia de trabalho do segurado
+- 10/04/2024: Realizado redução da luxação sob anestesia, sem intercorrências. Realizado osteossíntese de fratura do úmero proximal. Procedimento em centro cirúrgico
+- 10/04/2024: Alta hospitalar em condições satisfatórias após 5 dias de internação. Prescrição de afastamento por 90 (noventa) dias para consolidação da fratura e reabilitação funcional. Encaminhamento ao INSS
+- 10/04/2024: Atestado médico prescrevendo repouso durante 15 (quinze) dias após procedimento cirúrgico
+- 07/04/2024: Admissão na UPA24H IPIRÁ - Radiografia de ombro esquerdo evidenciando luxação de fratura de cabeça de úmero esquerdo
+- 09/04/2024: Encaminhamento para HOSP REG DE RUY BARBOSA - STA CASA DE MISERICORDIA
+- 11/04/2024: Alta hospitalar - Santa Casa de Misericórdia de Ruy Barbosa
+- 15/05/2024: Realizou tratamento cirúrgico ortopédico - Procedimento realizado sem intercorrências
+- ... (+5 eventos adicionais)
+
+[TRATAMENTOS DOCUMENTADOS]
+- Redução da luxação sob anestesia
+- Osteossíntese de fratura do úmero proximal
+- Internação hospitalar por 5 dias
+- Curativos diários
+- Uso de tipóia
+- Reabilitação funcional
+- Tratamento cirúrgico ortopédico
+- Retirada de fio
+- Fisioterapia motora com carga progressiva
+- RL (Ringer Lactato)
+- Enoxaparina
+- Cetoprofeno
+- ... (+2 tratamentos adicionais)
+
+[EXAMES COMPLEMENTARES]
+- Exames complementares (Em anexo ao prontuário)
+- Radiografia de ombro esquerdo (07/04/2024 | Luxação de fratura de cabeça de úmero esquerdo)
+- ECG (07/04/2024 | Arritmia sinusal)
+- RX (07/04/2024 | FRATURA FECHADA OMBRO E)
+- ECG (Sem Exame)
+- Ecocardio (Sem Exame)
+- USG (Sem Exame)
+- TC (Sem Exame)
+
+[DOCUMENTOS MÉDICOS REGISTRADOS]
+- Atestado médico (data 07/04/2024; UPA - Unidade de Pronto Atendimento) – Profissional: Dra Bianca Vieira
+- Relatório médico de alta hospitalar (data 10/04/2024; Santa Casa de Misericórdia de Ruy Barbosa) – Profissional: Dr. Rodrigo Rebouças - CRM 18855
+- Relatório médico para INSS (data 10/04/2024; Santa Casa de Misericórdia de Ruy Barbosa) – Profissional: Dr. Rodrigo Rebouças - CRM 18855
+- Atestado médico pós-cirúrgico (data 10/04/2024; Santa Casa de Misericórdia de Ruy Barbosa) – Profissional: Dr. Rodrigo Rebouças - CRM 18855
+- Requerimento de benefício por incapacidade - INSS (INSS - Instituto Nacional do Seguro Social) – Profissional: ⚠️ não identificado
+- Relatório de Alta Hospitalar (data 11/04/2024; Santa Casa de Misericórdia de Ruy Barbosa) – Profissional: ⚠️ não identificado
+- Relatório de Alta Hospitalar (data 15/05/2024; Santa Casa de Misericórdia de Ruy Barbosa) – Profissional: Dr. Rodrigo Rebouças - CRM 18855
+- Relatório de Encaminhamento (data 07/04/2024; UPA24H IPIRÁ) – Profissional: BIANCA OLIVEIRA FREITAS - CRM 33004/CREMEB
+- Procuração (data 08/07/2024; 2º Ofício de Ipirá - BA) – Profissional: ⚠️ não identificado
+- Relatório Médico - Histórico da Admissão (data 07/04/2024; UNIDADE DE PRONTO ATENDIMENTO GENARIO LIBORIO LIMA - UPA24H IPIRÁ) – Profissional: Neuracy dos Santos Silva
+- Relatório Médico - Evolução (data 08/04/2024; UPA24H IPIRÁ) – Profissional: ⚠️ não identificado
+- Relatório de Ocorrências - Histórico (data 17/04/2024; Central Estadual de Regulação - CER-CENTRAL DE REGULACAO DO ESTADO DA BAHIA) – Profissional: O SANTOS DA CRUZ - N° Cons.: 29337/CREMEB
+- ... (+2 documentos adicionais)
+
+[FONTES PROCESSADAS]
+- /Users/trkia/Desktop/super_agentes_claude/horus_super_agentes/data/input/_doc_cases/Carlinete da Silva Oliveira.pdf:1 (ocr)
+- /Users/trkia/Desktop/super_agentes_claude/horus_super_agentes/data/input/_doc_cases/Carlinete da Silva Oliveira.pdf:2 (ocr)
+- /Users/trkia/Desktop/super_agentes_claude/horus_super_agentes/data/input/_doc_cases/Carlinete da Silva Oliveira.pdf:3 (ocr)
+- /Users/trkia/Desktop/super_agentes_claude/horus_super_agentes/data/input/_doc_cases/Carlinete da Silva Oliveira.pdf:4 (ocr)
+- /Users/trkia/Desktop/super_agentes_claude/horus_super_agentes/data/input/_doc_cases/Carlinete da Silva Oliveira.pdf:5 (ocr)
+- /Users/trkia/Desktop/super_agentes_claude/horus_super_agentes/data/input/_doc_cases/Carlinete da Silva Oliveira.pdf:6 (ocr)
+- /Users/trkia/Desktop/super_agentes_claude/horus_super_agentes/data/input/_doc_cases/Carlinete da Silva Oliveira.pdf:7 (ocr)
+- /Users/trkia/Desktop/super_agentes_claude/horus_super_agentes/data/input/_doc_cases/Carlinete da Silva Oliveira.pdf:8 (ocr)
+- ... (+7 fontes adicionais)
+
+[ALERTAS]
+- ⚠️ Local ausente - revisar documento original.
+- ⚠️ Profissional não reconhecido no documento 'Requerimento de benefício por incapacidade - INSS' - confirmar no PDF.
+- ⚠️ Profissional não reconhecido no documento 'Relatório de Alta Hospitalar' - confirmar no PDF.
+- ⚠️ Profissional não reconhecido no documento 'Procuração' - confirmar no PDF.
+- ⚠️ Profissional não reconhecido no documento 'Relatório Médico - Evolução' - confirmar no PDF.
+
+[QUESTIONÁRIO RECONHECIDO]
+- Nome: CARLINETE DA SILVA OLIVEIRA
+- Profissao: AUXILIAR DE INDUSTRIA
+
+[PROFISSIONAIS IDENTIFICADOS]
+- DR. RODRIGO OLIVEIRA REBOUÇAS CRM (CRM 18855)
+- DR. RODRIGO REBOUÇAS - CRM (CRM 18855)
+- Dr. MÉDICO
+- Dr. Rodrigo Rebouças CKM (CRM 18855)
+- Dr. Rodrigo Rebouças Ortopecia (CRM 18855)
+- Dr. Rodrigo Rebouças Ortopedia (CRM 18855)
+
+[CID(s) DETECTADOS]
+A32, S42.2, S43.0, T36
+
+[LINHAS COM CID]
+- CID: S42.2/ S43.0
+- CID: S43.0
+- CID: S42.2/S43.0
+- CID: S43.0/S42.2
+
+[DOCUMENTOS MÉDICOS MAPEADOS]
+- pág. 4
+  No acidente ocorrido na data de __/___/______.
+- CIRURGIA | pág. 4
+  PROCEDIMENTO
+- pág. 5
+  CID: S42.2/ S43.0
+- EXAME | pág. 5
+  EXAMES: EM ANEXO AO PRONTUÁRIO.
+- CIRURGIA | pág. 6
+  REALIZADO OSTEOSSÍNTESE DE FRATURA DO ÚMERO PROXIMAL
+- pág. 6
+  CID: S43.0
+- CID_LIST | pág. 5
+  CID: S42.2/ S43.0
+- CID_LIST | pág. 6
+  CID: S43.0
+- CID_LIST | pág. 13
+  CID: S42.2/S43.0
+- CID_LIST | pág. 13
+  CID: S43.0/S42.2

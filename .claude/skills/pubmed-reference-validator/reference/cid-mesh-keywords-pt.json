@@ -1,0 +1,326 @@
+{
+  "comment": "Mapeamento de CIDs brasileiros frequentes em laudos periciais para termos MeSH e keywords",
+  "version": "1.0",
+  "last_updated": "2025-10-29",
+
+  "S92": {
+    "descricao": "Fratura do pé [exceto tornozelo]",
+    "mesh_terms": [
+      "Foot Injuries",
+      "Fractures, Bone",
+      "Metatarsal Bones",
+      "Calcaneus"
+    ],
+    "keywords_pt": [
+      "fratura de pé",
+      "fratura metatarso",
+      "fratura calcâneo",
+      "trauma de pé"
+    ],
+    "keywords_en": [
+      "foot fracture",
+      "metatarsal fracture",
+      "calcaneal fracture",
+      "foot trauma"
+    ]
+  },
+
+  "S82": {
+    "descricao": "Fratura da perna, incluindo tornozelo",
+    "mesh_terms": [
+      "Tibial Fractures",
+      "Ankle Injuries",
+      "Fractures, Bone",
+      "Leg Injuries"
+    ],
+    "keywords_pt": [
+      "fratura de tíbia",
+      "fratura de fíbula",
+      "fratura de perna",
+      "fratura de tornozelo"
+    ],
+    "keywords_en": [
+      "tibial fracture",
+      "fibular fracture",
+      "leg fracture",
+      "ankle fracture"
+    ]
+  },
+
+  "S72": {
+    "descricao": "Fratura do fêmur",
+    "mesh_terms": [
+      "Femoral Fractures",
+      "Hip Fractures",
+      "Fractures, Bone"
+    ],
+    "keywords_pt": [
+      "fratura de fêmur",
+      "fratura de quadril",
+      "fratura femoral"
+    ],
+    "keywords_en": [
+      "femoral fracture",
+      "hip fracture",
+      "femur fracture"
+    ]
+  },
+
+  "S42": {
+    "descricao": "Fratura do ombro e do braço",
+    "mesh_terms": [
+      "Shoulder Fractures",
+      "Humeral Fractures",
+      "Fractures, Bone"
+    ],
+    "keywords_pt": [
+      "fratura de úmero",
+      "fratura de ombro",
+      "fratura umeral"
+    ],
+    "keywords_en": [
+      "humeral fracture",
+      "shoulder fracture",
+      "humerus fracture"
+    ]
+  },
+
+  "S62": {
+    "descricao": "Fratura ao nível do punho e da mão",
+    "mesh_terms": [
+      "Hand Injuries",
+      "Wrist Injuries",
+      "Fractures, Bone"
+    ],
+    "keywords_pt": [
+      "fratura de mão",
+      "fratura de punho",
+      "fratura metacarpo"
+    ],
+    "keywords_en": [
+      "hand fracture",
+      "wrist fracture",
+      "metacarpal fracture"
+    ]
+  },
+
+  "M79": {
+    "descricao": "Outros transtornos dos tecidos moles, não classificados em outra parte",
+    "mesh_terms": [
+      "Musculoskeletal Pain",
+      "Soft Tissue Injuries",
+      "Chronic Pain"
+    ],
+    "keywords_pt": [
+      "dor musculoesquelética",
+      "dor crônica",
+      "lesão de tecido mole",
+      "dor persistente"
+    ],
+    "keywords_en": [
+      "musculoskeletal pain",
+      "chronic pain",
+      "soft tissue injury",
+      "persistent pain"
+    ]
+  },
+
+  "M51": {
+    "descricao": "Outros transtornos de discos intervertebrais",
+    "mesh_terms": [
+      "Intervertebral Disc Displacement",
+      "Intervertebral Disc Degeneration",
+      "Back Pain"
+    ],
+    "keywords_pt": [
+      "hérnia de disco",
+      "protrusão discal",
+      "degeneração discal",
+      "dor nas costas"
+    ],
+    "keywords_en": [
+      "disc herniation",
+      "disc protrusion",
+      "disc degeneration",
+      "back pain"
+    ]
+  },
+
+  "M23": {
+    "descricao": "Transtornos internos dos joelhos",
+    "mesh_terms": [
+      "Knee Injuries",
+      "Meniscus",
+      "Anterior Cruciate Ligament Injuries"
+    ],
+    "keywords_pt": [
+      "lesão de menisco",
+      "lesão de ligamento",
+      "trauma de joelho"
+    ],
+    "keywords_en": [
+      "meniscus tear",
+      "ligament injury",
+      "knee trauma"
+    ]
+  },
+
+  "M75": {
+    "descricao": "Lesões do ombro",
+    "mesh_terms": [
+      "Shoulder Injuries",
+      "Rotator Cuff Injuries",
+      "Shoulder Pain"
+    ],
+    "keywords_pt": [
+      "lesão de manguito rotador",
+      "tendinite de ombro",
+      "dor no ombro"
+    ],
+    "keywords_en": [
+      "rotator cuff tear",
+      "shoulder tendinitis",
+      "shoulder pain"
+    ]
+  },
+
+  "M77": {
+    "descricao": "Outras entesopatias",
+    "mesh_terms": [
+      "Tendinopathy",
+      "Epicondylitis",
+      "Tendinitis"
+    ],
+    "keywords_pt": [
+      "tendinite",
+      "epicondilite",
+      "entesopatia"
+    ],
+    "keywords_en": [
+      "tendinitis",
+      "epicondylitis",
+      "tendinopathy"
+    ]
+  },
+
+  "S06": {
+    "descricao": "Traumatismo intracraniano",
+    "mesh_terms": [
+      "Craniocerebral Trauma",
+      "Brain Injuries, Traumatic",
+      "Concussion"
+    ],
+    "keywords_pt": [
+      "traumatismo craniano",
+      "lesão cerebral",
+      "concussão"
+    ],
+    "keywords_en": [
+      "head trauma",
+      "traumatic brain injury",
+      "concussion"
+    ]
+  },
+
+  "S43": {
+    "descricao": "Luxação, entorse e distensão das articulações e dos ligamentos da cintura escapular",
+    "mesh_terms": [
+      "Shoulder Dislocation",
+      "Sprains and Strains",
+      "Shoulder Injuries"
+    ],
+    "keywords_pt": [
+      "luxação de ombro",
+      "entorse",
+      "distensão"
+    ],
+    "keywords_en": [
+      "shoulder dislocation",
+      "sprain",
+      "strain"
+    ]
+  },
+
+  "T93": {
+    "descricao": "Sequelas de traumatismos do membro inferior",
+    "mesh_terms": [
+      "Leg Injuries",
+      "Disability Evaluation",
+      "Quality of Life"
+    ],
+    "keywords_pt": [
+      "sequelas",
+      "incapacidade permanente",
+      "limitação funcional"
+    ],
+    "keywords_en": [
+      "sequelae",
+      "permanent disability",
+      "functional limitation"
+    ]
+  },
+
+  "profissoes": {
+    "comment": "Mapeamento de profissões brasileiras para termos ocupacionais MeSH",
+    "lavrador": {
+      "mesh_terms": ["Agricultural Workers' Diseases", "Rural Health"],
+      "keywords_en": ["agricultural worker", "farmer", "rural worker", "farm laborer"]
+    },
+    "pedreiro": {
+      "mesh_terms": ["Construction Industry", "Occupational Injuries"],
+      "keywords_en": ["construction worker", "mason", "builder", "bricklayer"]
+    },
+    "motorista": {
+      "mesh_terms": ["Automobile Driving", "Occupational Diseases"],
+      "keywords_en": ["driver", "professional driver", "truck driver"]
+    },
+    "mecânico": {
+      "mesh_terms": ["Occupational Exposure", "Mechanics"],
+      "keywords_en": ["mechanic", "automotive technician"]
+    },
+    "operário": {
+      "mesh_terms": ["Occupational Diseases", "Working Conditions"],
+      "keywords_en": ["manual worker", "laborer", "factory worker", "industrial worker"]
+    },
+    "empregada_domestica": {
+      "mesh_terms": ["Occupational Health", "Women, Working"],
+      "keywords_en": ["domestic worker", "housekeeper", "maid"]
+    },
+    "comerciante": {
+      "mesh_terms": ["Occupational Health", "Commerce"],
+      "keywords_en": ["salesperson", "merchant", "retail worker"]
+    },
+    "auxiliar_enfermagem": {
+      "mesh_terms": ["Nursing Staff", "Occupational Injuries"],
+      "keywords_en": ["nursing assistant", "nursing aide", "healthcare worker"]
+    }
+  },
+
+  "sequelas_comuns": {
+    "comment": "Keywords de sequelas frequentes em laudos",
+    "dor_ao_esforço": {
+      "keywords_en": ["exertional pain", "activity-related pain", "mechanical pain", "load pain"]
+    },
+    "limitacao_movimento": {
+      "keywords_en": ["range of motion limitation", "movement restriction", "decreased mobility"]
+    },
+    "marcha_claudicante": {
+      "keywords_en": ["limping", "gait disturbance", "abnormal gait", "claudication"]
+    },
+    "reducao_forca": {
+      "keywords_en": ["muscle weakness", "decreased strength", "reduced force"]
+    },
+    "cicatriz": {
+      "keywords_en": ["scar", "cicatrix", "surgical scar"]
+    },
+    "material_sintese": {
+      "keywords_en": ["internal fixation", "osteosynthesis", "plate and screw", "hardware"]
+    },
+    "artrose": {
+      "keywords_en": ["osteoarthritis", "degenerative joint disease", "post-traumatic arthritis"]
+    },
+    "parestesia": {
+      "keywords_en": ["paresthesia", "numbness", "tingling", "sensory disturbance"]
+    }
+  }
+}

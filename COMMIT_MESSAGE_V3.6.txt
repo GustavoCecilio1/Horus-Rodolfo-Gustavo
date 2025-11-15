@@ -1,0 +1,88 @@
+feat(agents): implementa 7 correções críticas do perito (V3.6)
+
+CONTEXTO:
+Análise técnica do perito sobre 10 laudos gerados identificou 7 correções
+críticas necessárias para alinhamento total com padrão técnico-pericial de
+auxílio-acidente. Todas implementadas com TDD rigoroso (43 testes).
+
+CORREÇÕES IMPLEMENTADAS:
+
+1. HistoryAgent - Atribuição ao Relato (3 testes TDD)
+   - Mudança: "foi vítima" → "periciando relata ter sido vítima"
+   - Regra: Anexo A, item 2 do GUIA MELHORIAS LAUDOS.pdf
+   - Impacto: Conformidade técnica-pericial
+
+2. HistoryAgent - Validação Documental (5 testes TDD)
+   - Mudança: Adiciona "A documentação confirma... (CID X)"
+   - Regra: Anexo A, item 3 (diagnóstico + CID + fonte obrigatórios)
+   - Impacto: Fundamentação documental do laudo
+
+3. HistoryAgent - Remover Conclusões (6 testes TDD)
+   - Mudança: Remove "limitam capacidade laboral" do histórico
+   - Regra: Anexo A, item 4 (conclusões proibidas no histórico)
+   - Impacto: Separação clara entre descrição e análise
+
+4. PhysicalExamAgent - Remover "Outros Sistemas" (6 testes TDD)
+   - Mudança: Prompt sem seção "Outros Sistemas"
+   - Regra: Anexo B, item 1 (foco estrito na sequela)
+   - Impacto: Objetividade pericial
+
+5. PhysicalExamAgent - Proibir Conclusões (2 testes TDD)
+   - Mudança: Prompt com "VEDADO concluir sobre capacidade laboral"
+   - Regra: Anexo B, item 2.e (seção 4 apenas descreve)
+   - Impacto: Clareza metodológica
+
+6. ConclusionAgent - Remover Prognóstico (11 testes TDD)
+   - Mudança: Remove "Recomenda-se fisioterapia/reavaliação"
+   - Regra: Seção 7, item 3.1.g (prognóstico vedado)
+   - Impacto: Foco em sequela consolidada/permanente
+
+7. ConclusionAgent - Sequelas Funcionais (10 testes TDD)
+   - Mudança: "material de síntese" → "limitação de amplitude"
+   - Regra: Seção 7, item 3.1.b (definição funcional obrigatória)
+   - Impacto: Precisão técnica-pericial
+
+ARQUIVOS MODIFICADOS:
+- agents/conclusion_agent.py (+148 linhas)
+- agents/history_agent_v3_5.py (+135 linhas)
+- agents/physical_exam_agent.py (+90 linhas)
+- agents/claude_extractor_agent.py (modelo atualizado)
+- agents/physical_exam_agent.py (modelo atualizado)
+- agents/quality_control_agent.py (modelo atualizado)
+- agents/questionnaire_agent.py (modelo atualizado)
+- agents/questionnaire_formulation_agent.py (modelo atualizado)
+- agents/summary_agent.py (modelo atualizado)
+- agents/technical_discussion_agent_v2.py (modelo atualizado)
+- .env (CLAUDE_MODEL: deprecated → claude-sonnet-4-20250514)
+
+ARQUIVOS CRIADOS (Testes TDD):
+- tests/test_conclusion_no_prognosis.py (241 linhas, 11 testes)
+- tests/test_sequelas_funcionais.py (358 linhas, 10 testes)
+- tests/test_history_atribuicao_validacao.py (403 linhas, 14 testes)
+- tests/test_physical_exam_prompt.py (176 linhas, 8 testes)
+
+DOCUMENTAÇÃO ATUALIZADA:
+- README.md (versão 3.6, métricas atualizadas)
+- STATUS.md (seção V3.6 com detalhamento técnico)
+- .claude/memory.md (lições aprendidas V3.6)
+
+VALIDAÇÃO:
+- 43/43 testes TDD passando (100%)
+- Caso real: Francisca Pereira de Sousa
+- Score QC: 80/100 (BOM)
+- Conformidade perito: 100% (7/7 correções)
+
+MÉTRICAS:
+- Linhas de código alteradas: 373
+- Linhas de testes criadas: 1.178
+- Tempo total: ~4 horas
+- Metodologia: TDD rigoroso
+- Cobertura: 100% das regras do perito
+
+BREAKING CHANGES: Nenhum
+BACKWARD COMPATIBILITY: Total (correções são melhorias internas)
+
+Referência: GUIA MELHORIAS LAUDOS.pdf (análise do perito)
+Issue: #V3.6
+
+

@@ -1,0 +1,43 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(python3:*)",
+      "Bash(pytest:*)",
+      "Bash(git:*)",
+      "Bash(pip:*)",
+      "Bash(brew:*)",
+      "Bash(cat:*)",
+      "Bash(ls:*)",
+      "Bash(grep:*)",
+      "Bash(find:*)",
+      "Bash(echo:*)",
+      "Bash(tee:*)",
+      "Bash(awk:*)",
+      "Bash(timeout:*)",
+      "Bash(killall:*)",
+      "Bash(uvx:*)",
+      "Bash(claude:*)",
+      "Read(//var/folders/bh/18m8zxv50k78ypf7b9z3jmqm0000gp/T/TemporaryItems/**)",
+      "Read(//Users/trkia/Library/Application Support/Claude/**)",
+      "Read(//Users/trkia/.claude/**)",
+      "Read(//Users/trkia/**)",
+      "Bash(timeout 30 pytest:*)",
+      "Bash(GIT_CURL_VERBOSE=1 GIT_TRACE=1 git push:*)",
+      "Bash(chmod:*)",
+      "Bash(export GOOGLE_APPLICATION_CREDENTIALS=\"/Users/trkia/.horus_secrets/horus-skills.json\")",
+      "Bash(time python3:*)",
+      "Bash(sha256sum:*)"
+    ],
+    "deny": [],
+    "ask": []
+  },
+  "enabledMcpjsonServers": [
+    "filesystem",
+    "templates",
+    "laudos_modelo",
+    "pdf-extraction",
+    "chroma",
+    "pubmed"
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json.schemastore.org/mcp.json",
+  "mcpServers": {
+    "filesystem": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "/Users/trkia/Desktop/super_agentes_claude/horus_super_agentes"
+      ],
+      "env": {
+        "MCP_TIMEOUT": "10000"
+      },
+      "disabled": false,
+      "alwaysAllow": [
+        "read_file",
+        "write_file",
+        "list_directory",
+        "create_directory"
+      ]
+    },
+    "templates": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "/Users/trkia/Desktop/super_agentes_claude/Templates modelo"
+      ],
+      "env": {
+        "MCP_TIMEOUT": "10000"
+      },
+      "disabled": false,
+      "alwaysAllow": [
+        "read_file",
+        "list_directory"
+      ]
+    },
+    "laudos_modelo": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "/Users/trkia/Desktop/super_agentes_claude/Laudos modelo"
+      ],
+      "env": {
+        "MCP_TIMEOUT": "10000"
+      },
+      "disabled": false,
+      "alwaysAllow": [
+        "read_file",
+        "list_directory"
+      ]
+    },
+    "pdf-extraction": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-pdf"],
+      "disabled": true
+    },
+    "chroma": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": ["mcp-server-chroma"],
+      "env": {
+        "CHROMA_DB_PATH": "/Users/trkia/Desktop/super_agentes_claude/horus_super_agentes/.chroma",
+        "MCP_TIMEOUT": "10000",
+        "MAX_MCP_OUTPUT_TOKENS": "25000"
+      },
+      "disabled": true
+    },
+    "pubmed": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@gradusnikov/pubmed-search-mcp-server"
+      ],
+      "env": {
+        "MCP_TIMEOUT": "15000",
+        "MAX_MCP_OUTPUT_TOKENS": "30000",
+        "PUBMED_API_KEY": "9f94b234b7b74e8e2f4bd755780d68c11f08"
+      },
+      "disabled": false
+    }
+  }
+}

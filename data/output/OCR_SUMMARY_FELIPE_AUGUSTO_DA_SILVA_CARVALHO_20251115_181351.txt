@@ -1,0 +1,205 @@
+RELATÓRIO DE EXTRAÇÃO OCR
+======================================================================
+Arquivo de origem: DOC Felipe Augusto da Silva Carvalho.pdf
+
+[DETALHES DO OCR]
+- Provedor: google_vision
+- Páginas OCR: 77
+- Confiança média informada: 0.949
+- Custo estimado: $0.1155
+- Idiomas detectados: pt, en
+- Tokens Claude (total): 66,102
+
+[DADOS DE IDENTIFICAÇÃO]
+- Nome: FELIPE AUGUSTO DA SILVA CARVALHO
+- CPF: 383.289.528-07
+- Sexo: M
+- Idade atual: 35 (à época do acidente: 32 anos)
+- Profissão: auxiliar administrativo
+- Data de nascimento: 20/06/1990
+
+[DADOS DO EVENTO]
+- Data do evento: 24/08/2022
+- Tipo do evento: acidente com moto
+- Local: Via pública em cruzamento
+- Circunstâncias: Acidente com moto resultando em fratura da tíbia esquerda
+
+[DIAGNÓSTICO]
+- CID principal: M25.9
+- CIDs secundários: M62.6, M77.9, S82.3, S82.6, S82.9, T93, M79.6, T93.2, S82.9, I87.2, S82.3
+- Descrição diagnóstica: fratura da tíbia esquerda com alterações pós cirúrgicas, dor e edema, peritendinopatia do tibial posterior
+
+[CRONOLOGIA (trechos principais)]
+- 24/08/2022: acidente com moto e fratura da tíbia esquerda
+- junho/2024: início de dor e edema
+- 12/05/2025: DUT (Data de Início da Incapacidade)
+- 13/05/2025: primeiro atestado médico emitido, sem retorno ao trabalho
+- 17/07/2025: RM do tornozelo esquerdo realizada
+- 05/11/2025: avaliação médico pericial BI - perícia inicial
+- 20/05/2009: Fratura de 5º metacarpo direito por queda da própria altura fora do horário/trajeto de trabalho - uso de tala gessada
+- 17/07/2009: Perícia INSS - imobilização em MSD - DCB: 17/09/2009
+- 05/10/2009: Perícia INSS - calo ósseo palpável em 5º MTCD, sem limitação funcional - cessação do benefício
+- 22/10/2014: Acidente de moto - fratura de clavícula direita
+- ... (+49 eventos adicionais)
+
+[TRATAMENTOS DOCUMENTADOS]
+- fisioterapia
+- uso de tramal
+- aguardando avaliação especializada para retirada do material de síntese
+- uso de bengala para marcha
+- Osteossíntese de tíbia e fíbula esquerdas (26/08/2022)
+- Haste intramedular em tíbia esquerda
+- Osteossíntese em fíbula distal esquerda
+- Limpeza cirúrgica para resolução de complicações locais
+- Imobilização com gesso circular
+- Uso de muletas canadenses
+- Fisioterapia solicitada (10 sessões para reabilitação pós-osteossíntese)
+- Reabilitação
+- ... (+18 tratamentos adicionais)
+
+[EXAMES COMPLEMENTARES]
+- RM do tornozelo esquerdo (17/07/2025 | alterações pós cirúrgicas notando-se elementos metálicos de fixação e osteossintese em topografia epimetadiafisária distal das fíbula e metadiafisária distal da fíbular e metafisária distal da tíbia/ sinais de peritendinopatia do tibial posterior)
+- Radiografia (20/05/2009 | Fratura de 5º metacarpo direito)
+- Radiografia (22/10/2014 | Fratura de clavícula direita)
+- Radiografia (05/11/2014 | Material metálico em clavícula)
+- Radiografia tornozelo esquerdo (24/08/2022 | Fratura de tíbia e fíbula)
+- Radiografia (09/11/2022 | Haste intramedular em tíbia esquerda e osteossíntese em fíbula distal esquerda; ossos desalinhados)
+- Radiografia MIE (15/03/2023 | Haste intramedular em tíbia esquerda e osteossíntese em fíbula distal esquerda; ossos desalinhados, fratura de tíbia parcialmente consolidada)
+- Radiografia de perna AP (24/08/2022 | Imagens realizadas no Hospital Cruzeiro do Sul)
+
+[DOCUMENTOS MÉDICOS REGISTRADOS]
+- Relatório médico (MT) – Profissional: Dr. Jackson Furuya
+- Atestado médico (data 13/05/2025) – Profissional: CRMSP 170294
+- Relatório de fisioterapia (data 29/08/2025; Fisiolife - Osasco) – Profissional: Dra. Isabel Morais
+- Relatório médico ao Perito do INSS (data 04/07/2023; Centro Clínico Santo Antônio) – Profissional: Dr. Rodrigo Braga Secanechia Paixão - CRM-SP 161746 TEOT 15322
+- Receita médica (data 04/07/2023; Centro Clínico Santo Antônio) – Profissional: Dr. Rodrigo Braga Secanechia Paixão
+- Laudo Médico Pericial INSS (data 17/07/2009; INSS) – Profissional: CADMED 2118882
+- Laudo Médico Pericial INSS (data 05/10/2009; INSS) – Profissional: CADMED 2121166
+- Laudo Médico Pericial INSS (data 19/11/2014; INSS) – Profissional: CADMED 2122553
+- Laudo Médico Pericial INSS (data 08/09/2022; INSS) – Profissional: CADMED 2121590
+- Laudo Médico Pericial INSS (data 05/12/2022; INSS) – Profissional: CADMED 2120585
+- Laudo Médico Pericial INSS (data 18/04/2023; INSS) – Profissional: CADMED 2121646
+- Laudo Médico Pericial INSS (data 01/09/2025; INSS) – Profissional: CADMED 2121735
+- ... (+37 documentos adicionais)
+
+[FONTES PROCESSADAS]
+- /Users/trkia/Desktop/super_agentes_claude/horus_super_agentes/data/input/_doc_cases/DOC Felipe Augusto da Silva Carvalho.pdf:1 (ocr)
+- /Users/trkia/Desktop/super_agentes_claude/horus_super_agentes/data/input/_doc_cases/DOC Felipe Augusto da Silva Carvalho.pdf:2 (ocr)
+- /Users/trkia/Desktop/super_agentes_claude/horus_super_agentes/data/input/_doc_cases/DOC Felipe Augusto da Silva Carvalho.pdf:3 (ocr)
+- /Users/trkia/Desktop/super_agentes_claude/horus_super_agentes/data/input/_doc_cases/DOC Felipe Augusto da Silva Carvalho.pdf:4 (ocr)
+- /Users/trkia/Desktop/super_agentes_claude/horus_super_agentes/data/input/_doc_cases/DOC Felipe Augusto da Silva Carvalho.pdf:5 (ocr)
+- /Users/trkia/Desktop/super_agentes_claude/horus_super_agentes/data/input/_doc_cases/DOC Felipe Augusto da Silva Carvalho.pdf:6 (ocr)
+- /Users/trkia/Desktop/super_agentes_claude/horus_super_agentes/data/input/_doc_cases/DOC Felipe Augusto da Silva Carvalho.pdf:7 (ocr)
+- /Users/trkia/Desktop/super_agentes_claude/horus_super_agentes/data/input/_doc_cases/DOC Felipe Augusto da Silva Carvalho.pdf:8 (ocr)
+- ... (+69 fontes adicionais)
+
+[QUESTIONÁRIO RECONHECIDO]
+- Cpf: 383.289.528-07
+- Data Nascimento: 20/06/1990
+- Idade: 33
+- Nome: FELIPE AUGUSTO DA SILVA CARVALHO
+- Profissao: FISCAL de Prevenção de perdas
+- Tipo Beneficio: 17/09/2009
+
+[PROFISSIONAIS IDENTIFICADOS]
+- DR ADRIANO MENDES
+- DR HAROLDO BANDEIRA DE M. FILHO CRM-SP (CRM SP 230028)
+- DR. EGIDIO CUZZIOL - CRM (CRM 32310)
+- Dr Adriano M. Almeida Ortopedia TEOT (CRM 105988)
+- Dr Felipe Augusto da Silva Gama CRM-SP (CRM SP 114826)
+- Dr Fé lix Queiroz Macedo Ortopedia e Traumatologia SRM-SP
+- Dr Félix Queiroz Macedo Ortopedia e Trau (CRM 243780)
+- Dr Félix Queiroz Macedo Ortopedia e Traumatologia CRM-SP (CRM SP 243780)
+- Dr. Adriano Almeida (CRM 105)
+- Dr. Adriano M. Almeida Ortopedista CRM (CRM 105988)
+- Dr. Adriano M. Almeida com CID S
+- Dr. Adriano M. Almeida com CID S (CRM 105988)
+- Dr. Alisson Cesar Vieira Ferreira (CRM 212887)
+- Dr. André Almeida Ortopedia e T (CRM 241010)
+- Dr. André Almeida Ortopedia e Traumatologia Cirurgia do Trauma CRM (CRM 241)
+- Dr. André Almeida Ortopedia e Traumatologia Cirurgia do Trauma CRM (CRM 241010)
+- Dr. JACKSON YUGO FURUYA CRM (CRM 145010)
+- Dr. Jackson Furuya CRMSP (CRM SP 145010)
+- Dr. Jackson Y. Furuya CRM-SR (CRM SR 145)
+- Dr. Jackson Y. Furuya CRM-SR (CRM 145010)
+- Dr. Mauro Mitsuo Inada Nome (CRM 117927)
+- Dr. Mauro Mitsuo Inada Nome (CRM SP 117927)
+- Dr. Mauro Mitsuo Inan CRM-SP (CRM SP 117927)
+- Dr. Mauro-Mitsuo Inada CRM-SP (CRM SP 117927)
+- Dr. Mauro-Mitsuo Inada CRM-SP (CRM 117927)
+- Dr. Patison Caieira Fer ORTOPEDIA (CRM 212887)
+- Dr. Patison Caieira Fer ORTOPEDIA (CRM SP 212)
+- Dr. Renato M. Louzada Ortopedia-Traumatologia CRM (CRM 49480)
+- Dr. Roaring B. S. Paixão CHM-SPIT TEOT (CRM 161746)
+- Dr. Rodrigo B. S. Paixão CRM-SP (CRM SP 161746)
+- Dr. Rodrigo B. S. Palko CRM-SP
+- Dr. Victor Hugo Pereira Silva Médico CRM-S (CRM S 246)
+- Dr. Victor Hugo Pereira Silva Médico CRM-S (CRM 246821)
+- Dr. Victor Hugo Pereira Silva Médico CRM-SP (CRM SP 246)
+- Dr. Victor Hugo Pereira Silva Médico CRM-SP (CRM 246821)
+- Dr. Whinsgton de Sousa Pereira Dr. Adriano M. Almeida Ortopedista CRM (CRM 105998)
+
+[CID(s) DETECTADOS]
+G46, L08, M25, M62, M77, S82, S82.2, S82.3, S82.6, S82.9, T11, T93, T93.2
+
+[LINHAS COM CID]
+- CID: S82.3
+- CID: S82.3
+- cid 10: S82
+- CID: S82.2 + S82.6
+- CID: S82.2
+- CID: S82.2
+- CID: S82.2
+- PACIENTE APRESENTANDO FRATURA DE DISTAL DE TIBIA E FIBULA ESQUERDA NO DIA 24/08/22 CID S82.
+- CID: T93.2 S82.9
+- avaliação especializada para retirada do material de síntese. CIDS M25,9/ M62,6/M77,9. Primeiro atestado médico (CRMSP 170294), emitido
+- 105988, Dr. Adriano M. Almeida com CID S82.6 e S82.3.
+- CID: T93
+- CID: S82
+- CID: S82
+- 105988, Dr. Adriano M. Almeida com CID S82.6 e S82.3.
+- CID: T93
+
+[DOCUMENTOS MÉDICOS MAPEADOS]
+- CIRURGIA | pág. 10
+  Te dico Ortopedista/Cirurgia
+- pág. 10
+  conclusivo quanto à capacidade laboral para fins previdenciários."
+- ATESTADO | pág. 10
+  4. Resolução CREMESP 126/2005 art 80 - "O atestado ou relatório médico... deve conter apenas informações sobre o diagnóstico, os exames
+- EXAME | pág. 21
+  Dexametasona 1 amp + SF 0,9% 100 mL
+- EXAME | pág. 21
+  DEXAmetasona, fosf dissodico 4 mg/mL
+- EXAME | pág. 37
+  PROCEDIMENTOS E EXAMES REALIZADOS
+- CIRURGIA | pág. 37
+  55-Código do Procedimento
+- CIRURGIA | pág. 37
+  63 Data e Assinatura de Procedimentos em Série
+- CIRURGIA | pág. 37
+  65 Total Procedimentos - R$
+- EXAME | pág. 37
+  OPERADORA OS RESULTADOS DOS EXAMES E
+- EXAME | 05/06/2025 | pág. 46
+  Data do Exame: 5/6/2025
+- CID_LIST | pág. 7
+  CID: S82.3
+- CID_LIST | pág. 13
+  cid 10: S82
+- CID_LIST | pág. 15
+  CID: S82.2 + S82.6
+- CID_LIST | pág. 15
+  CID: S82.2
+- CID_LIST | pág. 40
+  PACIENTE APRESENTANDO FRATURA DE DISTAL DE TIBIA E FIBULA ESQUERDA NO DIA 24/08/22 CID S82.
+- CID_LIST | pág. 41
+  CID: T93.2 S82.9
+- CID_LIST | pág. 56
+  avaliação especializada para retirada do material de síntese. CIDS M25,9/ M62,6/M77,9. Primeiro atestado médico (CRMSP 170294), emitido
+- CID_LIST | pág. 62
+  105988, Dr. Adriano M. Almeida com CID S82.6 e S82.3.
+- CID_LIST | pág. 41
+  CID: T93
+- CID_LIST | pág. 4
+  CID: S82

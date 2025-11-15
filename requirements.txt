@@ -1,0 +1,219 @@
+# ============================================================================
+# HÓRUS SUPER AGENTES - DEPENDÊNCIAS PYTHON
+# ============================================================================
+# Versão: 3.2 (Produção)
+# Python: 3.12+
+# Última Atualização: 01/11/2025 21:20
+#
+# ⚠️ AVISO DE MANUTENÇÃO:
+# Este arquivo deve ser atualizado sempre que:
+# - Nova biblioteca for adicionada ao projeto
+# - Versão mínima de dependência mudar
+# - Nova funcionalidade exigir nova biblioteca
+#
+# COMO ATUALIZAR:
+# 1. Adicionar dependência na seção apropriada
+# 2. Especificar versão mínima (>=) ou exata (==)
+# 3. Adicionar comentário explicando para que serve
+# 4. Atualizar "Última Atualização" acima
+# 5. Testar instalação: pip3 install -r requirements.txt
+#
+# Responsabilidade: Desenvolvedor que adicionar nova dependência
+# ============================================================================
+
+# ============================================================================
+# CORE - DEPENDÊNCIAS OBRIGATÓRIAS
+# ============================================================================
+
+# IA e APIs
+anthropic>=0.39.0              # Claude API (Anthropic)
+                               # Usado por todos agentes de geração
+                               # Versão 0.39+ suporta prompt caching
+
+# Validação de Dados
+pydantic>=2.0.0                # Validação de modelos de dados
+                               # Usado em MedicalData, AgentResult, etc
+                               # Versão 2.0+ tem performance melhorada
+
+# Configuração
+python-dotenv>=1.0.0           # Gerenciamento de variáveis de ambiente
+                               # Carrega ANTHROPIC_API_KEY do .env
+                               # Essencial para não commitar secrets
+
+# ============================================================================
+# PROCESSAMENTO DE DOCUMENTOS
+# ============================================================================
+
+# PDF
+pypdf>=3.0.0                   # Extração de texto de PDFs
+                               # Usado em ClaudeExtractorAgent
+                               # Versão 3.0+ tem melhor suporte a encoding
+
+# Word (DOCX)
+python-docx>=1.0.0             # Geração de documentos Word formatados
+                               # PLANEJADO: Exportação de laudos em DOCX
+                               # Atualmente usado apenas em testes
+
+# OCR / Imagens
+Pillow>=10.0.0                 # Manipulação de imagens (suporte a OCR)
+pytesseract>=0.3.13            # Wrapper Python para Tesseract OCR
+pdf2image>=1.16.3              # Renderizar páginas PDF em imagens para OCR
+
+# Google Cloud OCR (Híbrido V4.0)
+google-cloud-vision>=3.9.0     # Google Vision API (legacy - fallback)
+google-cloud-documentai>=2.20.0 # Google Document AI (primário OCR híbrido)
+                               # Manuscrito + tabelas + formulários
+                               # Precisão: 85-90% manuscrito, 95%+ tabelas
+
+# OpenAI Vision
+openai>=1.12.0                 # OpenAI GPT-4o Vision (fallback nível 2)
+                               # Manuscrito impossível + interpretação contexto
+                               # Usado quando Document AI confidence <85%
+
+# Azure Document Intelligence (opcional)
+azure-ai-formrecognizer>=3.3.0 # Azure Doc Intelligence (fallback nível 3 - opcional)
+                               # Formulários estruturados complexos
+                               # Ativar via AZURE_DOCUMENT_INTELLIGENCE_ENDPOINT
+
+# ============================================================================
+# TESTES E QUALIDADE
+# ============================================================================
+
+# Framework de Testes
+pytest>=7.4.0                  # Framework de testes automatizados
+                               # Usado em tests/integration, tests/unit
+                               # Configurado via pytest.ini
+
+pytest-cov>=4.1.0              # Cobertura de código
+                               # Gera relatórios HTML de coverage
+                               # Meta: >70% de cobertura
+
+# ============================================================================
+# DEPENDÊNCIAS OPCIONAIS (Futuras Implementações)
+# ============================================================================
+
+# Descomente conforme necessário:
+
+# --- OCR Local ---
+# pdf2image>=1.16.3            # Converter PDF em imagens para OCR (agora obrigatório)
+
+# --- Frameworks Multi-Agente ---
+# langchain>=0.1.0             # Framework para aplicações LLM
+# langgraph>=0.0.20            # Orquestração de workflows de agentes
+
+# --- Banco de Dados ---
+# supabase>=2.0.0              # Cliente Supabase (PostgreSQL)
+# sqlalchemy>=2.0.0            # ORM para SQL (alternativa ao Supabase)
+
+# --- Formatação e Linting (Dev) ---
+# black>=23.0.0                # Formatação automática de código
+# mypy>=1.5.0                  # Type checking estático
+# pylint>=3.0.0                # Linting e análise de código
+
+# --- Web Framework (Dashboard) ---
+# fastapi>=0.100.0             # API REST para integração
+# uvicorn>=0.23.0              # Servidor ASGI para FastAPI
+# streamlit>=1.25.0            # Dashboard web interativo
+
+# ============================================================================
+# NOTAS DE INSTALAÇÃO
+# ============================================================================
+#
+# INSTALAÇÃO PADRÃO (todas as dependências core):
+#   pip3 install -r requirements.txt
+#
+# INSTALAÇÃO COM CACHE (mais rápido em reinstalações):
+#   pip3 install -r requirements.txt --cache-dir=.pip-cache
+#
+# ATUALIZAR TODAS AS DEPENDÊNCIAS:
+#   pip3 install -r requirements.txt --upgrade
+#
+# VERIFICAR O QUE ESTÁ INSTALADO:
+#   pip3 list | grep -E "(anthropic|pypdf|pydantic|dotenv|pytest|docx)"
+#
+# DESINSTALAR TUDO (cuidado!):
+#   pip3 uninstall -r requirements.txt -y
+#
+# ============================================================================
+# VERSÕES TESTADAS E HOMOLOGADAS
+# ============================================================================
+#
+# Última homologação: 25/10/2025
+# Python: 3.12.7 e 3.13.7
+# Sistema: macOS 14.5 (Darwin 24.5.0)
+#
+# Combinação testada em produção (V3.1):
+# - anthropic==0.71.0
+# - pypdf==3.0.1
+# - pydantic==2.12.2
+# - python-dotenv==1.1.1
+# - python-docx==1.2.0
+# - pytest==7.4.0
+# - pytest-cov==4.1.0
+#
+# ============================================================================
+# TROUBLESHOOTING
+# ============================================================================
+#
+# ERRO: "No module named 'anthropic'"
+# Solução: pip3 install anthropic>=0.39.0
+#
+# ERRO: "ModuleNotFoundError: No module named 'dotenv'"
+# Solução: pip3 install python-dotenv>=1.0.0
+#
+# ERRO: Dependências conflitantes
+# Solução: pip3 install --upgrade pip && pip3 install -r requirements.txt --force-reinstall
+#
+# ERRO: Permissão negada
+# Solução: pip3 install -r requirements.txt --user
+#
+# ============================================================================
+# CUSTOS E PERFORMANCE
+# ============================================================================
+#
+# IMPACTO DE BIBLIOTECAS NOS CUSTOS:
+#
+# anthropic:
+#   - Custo: $0.17/laudo (média V3.1)
+#   - Tokens: ~18.500/laudo
+#   - Performance: 1-2 min/laudo
+#   - Orçamento: $1.00/laudo (83% margem)
+#
+# pypdf:
+#   - Custo: $0 (processamento local)
+#   - Performance: <1s para PDFs <5MB
+#   - Limitação: Não faz OCR (só texto nativo)
+#
+# python-docx:
+#   - Custo: $0 (processamento local)
+#   - Performance: <1s para gerar DOCX
+#   - Status: Planejado (não implementado)
+#
+# ============================================================================
+# CHANGELOG
+# ============================================================================
+#
+# v4.0 (14/11/2025):
+# - Adicionado google-cloud-documentai>=2.20.0 (OCR híbrido primário)
+# - Adicionado openai>=1.12.0 (GPT-4o Vision fallback)
+# - Adicionado azure-ai-formrecognizer>=3.3.0 (fallback opcional)
+# - Sistema OCR híbrido de 3 níveis implementado
+# - Precisão esperada: >95% (vs 75% anterior)
+#
+# v3.1 (25/10/2025):
+# - Adicionado python-docx>=1.0.0 (planejado para DOCX export)
+# - Atualizado anthropic para >=0.39.0 (prompt caching)
+# - Documentação completa adicionada
+# - Seções organizadas por categoria
+#
+# v3.0 (19/10/2025):
+# - Adicionado pytest e pytest-cov
+# - Versões mínimas especificadas
+#
+# v2.0 (16/10/2025):
+# - Estrutura básica criada
+# - Dependências core (anthropic, pypdf, pydantic)
+#
+# ============================================================================
+
+# FIM DO ARQUIVO - requirements.txt

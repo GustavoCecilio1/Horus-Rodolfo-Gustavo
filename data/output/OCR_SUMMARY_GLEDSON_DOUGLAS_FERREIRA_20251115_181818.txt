@@ -1,0 +1,201 @@
+RELATÓRIO DE EXTRAÇÃO OCR
+======================================================================
+Arquivo de origem: Gledson Douglas Ferreira.pdf
+
+[DETALHES DO OCR]
+- Provedor: google_vision
+- Páginas OCR: 62
+- Confiança média informada: 0.897
+- Custo estimado: $0.0930
+- Idiomas detectados: pt
+- Tokens Claude (total): 40,578
+
+[DADOS DE IDENTIFICAÇÃO]
+- Nome: GLEDSON DOUGLAS FERREIRA
+- CPF: 089.240.086-25
+- Sexo: M
+- Idade atual: 37 (à época do acidente: 37 anos)
+- Profissão: Borracheiro
+- Data de nascimento: 17/03/1985
+
+[DADOS DO EVENTO]
+- Data do evento: 05/04/2022
+- Tipo do evento: Acidente de moto
+- Local: Caminho do trabalho
+- Circunstâncias: Vindo do trabalho, derrapou no asfalto
+
+[DIAGNÓSTICO]
+- CID principal: S52.6
+- CIDs secundários: S62.0
+- Descrição diagnóstica: Fratura de fêmur da perna direita
+
+[CRONOLOGIA (trechos principais)]
+- 05/04/2022: Atendimento ambulatorial na UPA Zona Leste Mogi Mirim
+- 05/04/2022: Acidente de moto no caminho do trabalho com fratura de fêmur direito
+- 14/04/2022: Conclusão de documento pericial
+- 06/04/2022: Acidente motociclístico com fratura de fêmur direito e fratura de punho direito
+- 06/04/2022: Cirurgia de osteossíntese de rádio distal direito realizada pelo Dr. Alexandre A. Lima - início 13:45h, término 15:45h, duração 02:00h
+- 15/04/2022: Cirurgia realizada pelo Dr. Leandro de Mattos
+- 05/04/2022: Acidente motociclístico com trauma. Paciente chegou em prancha rígida com colar cervical, apresentando dor e desvio no quadril direito e punho direito. Neurovascular preservado. Internação para tratamento cirúrgico de urgência
+- 05/04/2022: Realização de radiografias: punho direito (fratura da metáfise radial distal), coxa direita (fratura do colo femoral), quadril direito (fratura do colo femoral) e bacia (fratura do colo femoral direito)
+- 05/04/2022: Admissão para internação cirúrgica. Diagnóstico: fratura subtrocantérica. Internação às 09:32
+- 05/04/2022: Realização de osteossíntese de fêmur proximal. Paciente em DDH sob raquianestesia em mesa de tração. Fixação com PFN segundo protocolo padrão. Sem intercorrências
+- ... (+8 eventos adicionais)
+
+[TRATAMENTOS DOCUMENTADOS]
+- Duas cirurgias
+- Osteossíntese de rádio distal direito
+- Fixação de fêmur direito
+- Imobilização gessada tipo goteira para punho direito
+- Uso de placa 4x4 e parafusos corticais
+- Fixação metálica
+- Prescrição de Vioxx 4mg
+- Prescrição de Flancox 500mg
+- Osteossíntese de fêmur proximal com PFN (Proximal Femoral Nail)
+- Osteossíntese de punho direito
+- Soro fisiológico 0,9% 500ml de 12/12h
+- Dipirona 1 ampola de 6/6h
+- ... (+7 tratamentos adicionais)
+
+[EXAMES COMPLEMENTARES]
+- Tempo de Protrombina (Valor de Referência: 12,0 a 15.0 segundos; 70 a 100%; Até 1.20)
+- Tempo de Tromboplastina Parcial Ativado (Tempo do paciente: 27 segundos (Valor de Referência: 27,0 a 40,0 segundos))
+- Exame Complementar Direto (Depende de Exame Complementar Direto em 60 dias)
+- Raio-X (06/04/2022 | Solicitado RX cervical + tórax + quadril + pelve + braço + perna D + fêmur)
+- Exame físico inicial (06/04/2022 | Braço direito: desvio em punho, escoriação. Dor à palpação em lateral de quadril. Rotação externa de MID. Glasgow 15, PIFR)
+- Exame pericial IML (Imobilização gessada tipo goteira para punho direito, cicatrizes cirúrgicas na região lateral da coxa direita, escoriações em cotovelo e região anterior da perna direita, edema em tornozelo direito. Sem déficits neurológicos)
+- Hemograma Completo (05/04/2022 | Leucócitos 20.390/mm³ (elevado), Hemoglobina 14,2 g/dL, Plaquetas 299.000/mm³. Presença de hemácias normocíticas e normocrômicas)
+- Ureia (05/04/2022 | 17 mg/dL (normal))
+
+[DOCUMENTOS MÉDICOS REGISTRADOS]
+- Ficha de Atendimento Ambulatorial (data 05/04/2022; UPA ZONA LESTE MOGI MIRIM - Secretaria Municipal de Saúde) – Profissional: ⚠️ não identificado
+- Exames Laboratoriais – Profissional: Dra. Fernanda Aparecida Pereira CRBM 48.001
+- Laudo Pericial (data 14/04/2022; Superintendência da Polícia Técnico-Científica do Estado de São Paulo) – Profissional: Antonio Sergio Barata Cavalcante
+- Boletim de Centro Cirúrgico (data 06/04/2022; Santa Casa de Misericórdia de Mogi Mirim) – Profissional: Dr. Alexandre A. Lima
+- Relatório Cirúrgico (data 15/04/2022; Santa Casa de Misericórdia de Mogi Mirim) – Profissional: Dr. Leandro de Mattos
+- Ficha de Transferência (data 06/04/2022; UPA/Santa Casa de Mogi Mirim) – Profissional: Dra. Isabelle Sarpa
+- Receituário Médico (data 29/06/2022; Santa Casa de Misericórdia de Mogi Mirim) – Profissional: Dr. Alexandre A. Lima
+- Laudo Pericial IML (Instituto Médico Legal) – Profissional: ⚠️ não identificado
+- Prescrição Farmacêutica (data 01/05/2022; Ambulatório Ortopedia) – Profissional: ⚠️ não identificado
+- Boletim de Ocorrência (data 12/04/2022; Delegacia de Polícia de Mogi Mirim) – Profissional: ⚠️ não identificado
+- Ficha de Atendimento Ambulatorial (data 05/04/2022; Santa Casa de Misericórdia de Mogi Mirim) – Profissional: Dr. Leandro de Mattos - CRM-SP 145979
+- Laudos Radiográficos (data 05/04/2022; DATAX Serviços Médicos Ltda) – Profissional: Dr. Fernando Xavier Borges - CRM-SP 140864
+- ... (+11 documentos adicionais)
+
+[FONTES PROCESSADAS]
+- /Users/trkia/Desktop/super_agentes_claude/horus_super_agentes/data/input/_doc_cases/Gledson Douglas Ferreira.pdf:1 (ocr)
+- /Users/trkia/Desktop/super_agentes_claude/horus_super_agentes/data/input/_doc_cases/Gledson Douglas Ferreira.pdf:2 (ocr)
+- /Users/trkia/Desktop/super_agentes_claude/horus_super_agentes/data/input/_doc_cases/Gledson Douglas Ferreira.pdf:3 (ocr)
+- /Users/trkia/Desktop/super_agentes_claude/horus_super_agentes/data/input/_doc_cases/Gledson Douglas Ferreira.pdf:4 (ocr)
+- /Users/trkia/Desktop/super_agentes_claude/horus_super_agentes/data/input/_doc_cases/Gledson Douglas Ferreira.pdf:5 (ocr)
+- /Users/trkia/Desktop/super_agentes_claude/horus_super_agentes/data/input/_doc_cases/Gledson Douglas Ferreira.pdf:6 (ocr)
+- /Users/trkia/Desktop/super_agentes_claude/horus_super_agentes/data/input/_doc_cases/Gledson Douglas Ferreira.pdf:7 (ocr)
+- /Users/trkia/Desktop/super_agentes_claude/horus_super_agentes/data/input/_doc_cases/Gledson Douglas Ferreira.pdf:8 (ocr)
+- ... (+54 fontes adicionais)
+
+[ALERTAS]
+- ⚠️ Profissional não reconhecido no documento 'Ficha de Atendimento Ambulatorial' - confirmar no PDF.
+- ⚠️ Profissional não reconhecido no documento 'Laudo Pericial IML' - confirmar no PDF.
+- ⚠️ Profissional não reconhecido no documento 'Prescrição Farmacêutica' - confirmar no PDF.
+- ⚠️ Profissional não reconhecido no documento 'Boletim de Ocorrência' - confirmar no PDF.
+
+[QUESTIONÁRIO RECONHECIDO]
+- Cpf: 089.240.086-25
+- Data Nascimento: 17/03/1985
+- Idade: 37
+- Nome: Gebzen Doughs
+- Profissao: Borrachuro
+
+[PROFISSIONAIS IDENTIFICADOS]
+- DR. JORGE TIBIRIÇA
+- DR. JORGE TIBIRIÇÁ
+- Dr. Alexandre A Lima ORTOPEDISTA CRM (CRM 98975)
+- Dr. Alexandre A. Lima -ORTOPEDISTA CRM (CRM 98975)
+- Dr. Alexandre A. Lima ORTORADISTA CRM (CRM 98975)
+- Dr. Alexing A.-Lima. ORTOPEDISTA CIRURGIÃO
+- Dr. Anderson G. K. Pauta
+- Dr. Anderson G. L. Paula Medico (CRM 135431)
+- Dr. Eduardo de Oliveira
+- Dr. Femando Forgeri Silveira Medico CRM-SP (CRM SP 192)
+- Dr. Fernando Xavier Borges CRM-SP (CRM SP 140864)
+- Dr. Guilherme F. Campos Ortopedia e Traumatologia CRM-SP (CRM SP 135)
+- Dr. Leandro de Matt (CRM SP 145979)
+- Dr. Leandro de Matto's Ortopedall Serv. Mé
+- Dr. Leandro de Mattos Ortopedall Serv. Méd. CRM-SP M
+- Dr. Leandro de Mattos Ortopedia Serv. Méd. S (CRM SP 145979)
+- Dr. Leandro de Mattos Ortopediall Serv. Méd.
+- Dr. Leandro de Mattos Ortopediall Sery. Méd. S (CRM SP 145979)
+
+[CID(s) DETECTADOS]
+S52.6, T07
+
+[LINHAS COM CID]
+- peatuves subbio conterica + Preatura decID:/ T07
+
+[DOCUMENTOS MÉDICOS MAPEADOS]
+- EXAME | 07/04/2022 | pág. 3
+  Data Exame: 07/04/2022
+- pág. 6
+  peatuves subbio conterica + Preatura decID:/ T07
+- EXAME | 05/04/2022 | pág. 6
+  Data Exame: 05/04/2022
+- pág. 6
+  CID:
+- EXAME | pág. 11
+  a) Realizar intervenções cirúrgicas, biópsias, exames, anestesia, e outros⠀
+- CIRURGIA | pág. 11
+  procedimentos que se fizerem necessários para a completa recuperação do paciente:
+- pág. 12
+  mesmo quando se tratar de puerpera e por necessidade médica, o recém-nascido tenha
+- CIRURGIA | pág. 12
+  pré-operatório como no pós-operatório junto ao procedimento que irei realizar.
+- CIRURGIA | pág. 12
+  adiamento do procedimento é a melhor opção no momento.
+- CIRURGIA | pág. 12
+  c) Estou ciente que, caso opte pela realização do procedimento, quando do atendimento
+- CIRURGIA | pág. 12
+  clínico, quando da internação hospitalar, quando do procedimento cirurgico,
+- CIRURGIA | pág. 13
+  d) Estou ciente de que, caso opte pela cirurgia, pode ser que não haja liberação de
+- CIRURGIA | pág. 13
+  dúvidas no presente momento de que darei seguimento ao procedimento cirurgico,
+- CIRURGIA | pág. 13
+  ciente dos riscos em ser contaminado no decorre do procedimento.
+- CIRURGIA | pág. 15
+  Nome da cirurgia: estorsentere de femur procemal
+- CIRURGIA | pág. 15
+  Nome da cirurgia:
+- pág. 21
+  TRANSAMIN (ÁCIDO TRANEXÂMICO)
+- CIRURGIA | pág. 22
+  CAPA DE VÍDEO CIRURGIA (PCE)
+- CIRURGIA | pág. 22
+  TESOURA DE VÍDEO CIRURGIA
+- CIRURGIA | pág. 22
+  LUVA DE PROCEDIMENTO
+- CIRURGIA | pág. 23
+  PROCEDIMENTO PROPOSTO
+- 14/12/2021 | pág. 31
+  AT:5882553 em 14/12/2021 08:32:0008:32- Dr.: ADHEMAR DE OLIVEIRA DAVALOS CID:
+- 14/12/2021 | pág. 31
+  AT:5882336 em 14/12/2021 07:17:5907:17- Dr.:ROSANA APARECIDA BAPTISTA
+- pág. 31
+  Oct refere acidente motox antiparo fixo, mega pesta de consciencia e sais
+- LAUDO | pág. 33
+  LAUDO
+- pág. 33
+  MÃE RESP.:MARIA APARECIDA RIBEIRO
+- EXAME | pág. 33
+  PRINCIPAIS RESULTADOS DE PROVAS DIAGNOSTICAS (RESULTADO EXAMES REALIZADOS)
+- EXAME | pág. 40
+  EXAME FÍSICO: BEto, sem queenar. FO sicabrezada
+- ATESTADO | pág. 45
+  Receituário
+- CIRURGIA | pág. 46
+  Traumatologia - Data da Cirurgia/Trauma
+- CIRURGIA | pág. 47
+  TAMBEM FEZ NA DATA DE 60 DE ABRIL UMA CIRURGIA NO PULSO, E QUE TAMBEM DIVERSOS RALADOS
+- CIRURGIA | pág. 61
+  TRANSFERIDO PARA SANTA CASA ONDE PASSOU POR CIRURGIA DO FEMUR DEVIDO A FRATURA
+- CID_LIST | pág. 6
+  peatuves subbio conterica + Preatura decID:/ T07
